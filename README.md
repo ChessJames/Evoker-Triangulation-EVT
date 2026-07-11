@@ -42,5 +42,5 @@ https://www.youtube.com/shorts/bKcrxAydfbk video by 07km, evoker tech was crazy,
 use my code however you like, skid, fork it, idc it is Ai generated. 
 
 # Video documentation
-Unlisted test video showing off some basic stuff, no triangulation actually shown, Ill upload smth demontrating it later on(ghost wind charges are a server client desync not present on most other servers, just a via version thing)
-https://www.youtube.com/watch?v=zW80m3Nka_A 
+Triangulation shown, Owner Stuff Shown. Only 3 account demo, not 2 or 1 person, those are really inaccurate at long distances anyway lol
+https://youtu.be/3RFyLooJ-cw

@@ -1,0 +1,8 @@
+# Evoker-Tri input files — one Inputsread.csv path per line.
+# Put the file from EACH machine (opposite ends of the world) here.
+# Lines starting with # are ignored. Paths may be quoted or bare.
+#
+# Example (edit these to your real paths / network shares):
+# C:\Users\MachineA\AppData\Roaming\.minecraft\Evoker Triag\Inputsread.csv
+# \\MACHINE-B\share\.minecraft\Evoker Triag\Inputsread.csv
+
